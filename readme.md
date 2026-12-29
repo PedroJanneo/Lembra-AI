@@ -49,8 +49,8 @@ Sabe quando você paga algo para um amigo durante um passeio e ouve um "depois t
 
 1. Clone o repositório e entre na pasta do backend:
     ```sh
-    git clone <url-do-repositorio>
-    cd <pasta-do-repositorio>/lembrai
+    git clone https://github.com/PedroJanneo/Lembra-AI
+    cd Lembra-AI/lembrai
     ```
 2. Configure o banco, o Twilio e o Stripe em `src/main/resources/application.properties` (veja [Configuração](#configuração)).
 3. Instale as dependências:
